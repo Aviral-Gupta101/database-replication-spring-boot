@@ -1,0 +1,24 @@
+services:
+  mysql-master:
+    image: mysql:8.0-oraclelinux9
+    container_name: mysql-master
+    environment:
+      - MYSQL_ROOT_PASSWORD=toor
+    networks:
+      - mysql-net
+    ports:
+      - "3306:3306"
+    
+  mysql-slave:
+    image: mysql:8.0-oraclelinux9
+    container_name: mysql-slave
+    environment:
+      - MYSQL_ROOT_PASSWORD=toor
+    networks:
+      - mysql-net
+    ports:
+      - "3307:3306"
+
+networks:
+  mysql-net:
+    name: mysql-net
