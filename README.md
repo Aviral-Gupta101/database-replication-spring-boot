@@ -9,10 +9,10 @@ docker compose up
 ## Mysql-Master 
 
 Connect to mysql-master cli (shell/bash)
-Inside the below folder create config file 
+In the below directory create configuration file mysql.cnf
 
 ```
-/etc/mysql/conf.d/<your_config_file_name>
+/etc/mysql/conf.d/
 ```
 
 and put the below data
@@ -40,10 +40,10 @@ Restart the mysql-master container
 ## Mysql-Slave
 
 Connect to mysql-slave cli (shell/bash)
-Inside the below folder create config file 
+In the below directory create configuration file mysql.cnf
 
 ```
-/etc/mysql/conf.d/<your_config_file_name>
+/etc/mysql/conf.d/
 ```
 
 and put the below data
